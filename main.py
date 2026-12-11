@@ -40,3 +40,16 @@ def sum_of_squares(numbers):
         The sum of each number squared.
     """
     return sum(number * number for number in numbers)
+
+
+def sort_and_sum_of_squares(items):
+    """Return the sum of the squares of the sorted items.
+
+    Args:
+        items: An iterable of numbers.
+
+    Returns:
+        The sum of each sorted number squared.
+    """
+    sorted_items = bubble_sort(items)
+    return sum_of_squares(sorted_items)
